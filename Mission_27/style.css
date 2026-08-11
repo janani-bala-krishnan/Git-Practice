@@ -1,0 +1,25 @@
+h1 {
+    text-align: center;
+}
+
+title {
+    color: blue;
+}
+
+.first {
+    font-style: italic;
+    color: green;
+}
+
+a[target] {
+    text-decoration: none;
+    color: purple;
+}
+
+a:hover {
+    color: red;
+}
+
+p:first-child {
+    background-color: lightyellow;
+}

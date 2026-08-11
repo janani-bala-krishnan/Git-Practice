@@ -1,0 +1,12 @@
+body {
+    background-color: lightgrey;
+}
+
+.janani {
+    width: 250px;
+    background-color: lightblue;
+    padding: 20px;
+    border: 4px solid blue;
+    margin: 30px;
+    box-sizing: border-box;
+}

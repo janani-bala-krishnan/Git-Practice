@@ -1,0 +1,13 @@
+body {
+    background-color: red;
+}
+
+.css {
+    background-color: gold;
+    color: black;
+    width: 60%;
+    height: 200px;
+    margin: 20px;
+    padding: 1 rem;
+    font-size: 1 rem;
+}
